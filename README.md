@@ -6,12 +6,12 @@
 
 ## Equipe
 
-**Nome do time:** ____________________
+**Nome do time:** Cuiudos
 
 | Nome | Matrícula | Usuário do GitHub |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
+| Angelo | 2420909 | angelotoledano |
+| Lucas  | 1901254 |  |
+| Nicole |  |  |
 |  |  |  |
 |  |  |  |
 
